@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F4F2EC">
+<title>Проверено! — мифы о здоровье без заблуждений</title>
+<meta name="description" content="Шесть разборов мифов о питании, сне и движении, викторина «миф или факт», чек-лист надёжной публикации и ссылки на первоисточники.">
+
+<!-- Безопасность: GitHub Pages не отдаёт произвольные заголовки, поэтому CSP через meta -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Проверено! — мифы о здоровье">
+<meta property="og:description" content="Разборы мифов, викторина и чек-лист критического мышления.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2316181C'/%3E%3Cpath d='M9 17l4.5 4.5L23 11' fill='none' stroke='%23D6F24B' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Единственный SVG-спрайт: стрелка «наверх». Вся остальная графика — файлы картинок -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-arrow-up" viewBox="0 0 24 24">
+    <path d="M12 19V6M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#myths">Перейти к содержимому</a>
+<div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
+
+<header class="head">
+  <div class="wrap head-row">
+    <!-- Клик по логотипу уводит на самый верх -->
+    <a class="brand" href="#top" aria-label="Проверено! — на самый верх">
+      <span class="brand-logo img-frame" data-num="✓">
+        <img src="logo.png" data-fallback="logo|logo.webp" width="640" height="640" decoding="async" alt="">
+      </span>
+      <span class="brand-text">Проверено</span>
+    </a>
+
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Разделы сайта">
+      <a class="nav-a" href="#myths">Разборы</a>
+      <a class="nav-a" href="#quiz">Викторина</a>
+      <a class="nav-a" href="#checklist">Чек-лист</a>
+      <a class="nav-a" href="#sources">Источники</a>
+      <a class="btn btn-ink btn-s nav-cta" href="#quiz">Проверить себя</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ПЕРВЫЙ ЭКРАН -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Здоровье без заблуждений</p>
+        <h1>Мифы о здоровье.<br><em>Давай по фактам.</em></h1>
+        <p class="lead">Помогаем отличать популярные заблуждения от научных данных. Без заумных терминов, с объяснением каждого вердикта и ссылкой на первоисточник.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ink" href="#myths">Разобраться в мифах</a>
+          <a class="btn btn-line" href="#quiz">Проверить себя<span aria-hidden="true"> ↗</span></a>
+        </div>
+        <p class="hero-note"><span class="dot" aria-hidden="true"></span>Опираемся на науку и ссылаемся на первоисточники</p>
+      </div>
+
+      <div class="hero-art" id="heroArt">
+        <figure class="hero-photo">
+          <span class="hero-img-wrap img-frame" data-num="✦">
+            <img class="hero-img" src="lampa.png" data-fallback="lampa|lampa.webp" width="640" height="640" fetchpriority="high" decoding="async" alt="Лампочка с зелёной галочкой внутри — символ проверенного факта">
+          </span>
+          <figcaption>
+            <span class="tag tag-fact">Проверено</span>
+            <span class="stamp-q">«Это точно полезно?»</span>
+            <span class="stamp-a">включаем критическое мышление</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-row">
+        <span>Меньше мифов</span><i>✳</i><span>Больше осознанности</span><i>✧</i><span>Факты внутри</span><i>✳</i>
+        <span>Меньше мифов</span><i>✳</i><span>Больше осознанности</span><i>✧</i><span>Факты внутри</span><i>✳</i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРИНЦИПЫ -->
+  <section class="band" aria-labelledby="values-t">
+    <div class="wrap">
+      <h2 class="sr" id="values-t">Принципы проекта</h2>
+      <ul class="values">
+        <li class="reveal"><span class="v-n">01</span><b>Понятно о сложном</b><span>Без заумных терминов и запугивания</span></li>
+        <li class="reveal"><span class="v-n">02</span><b>Проверенные источники</b><span>ВОЗ, CDC, NIH и научные обзоры</span></li>
+        <li class="reveal"><span class="v-n">03</span><b>Знания через практику</b><span>Разборы, викторина и чек-листы</span></li>
+        <li class="reveal"><span class="v-n">04</span><b>Осознанный выбор</b><span>Навык проверять, а не верить</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ИНТЕРАКТИВ 1: РАЗБОРЫ -->
+  <section class="sec" id="myths" aria-labelledby="myths-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Разбираемся вместе</p>
+          <h2 class="h2" id="myths-t">Знакомо звучит.<br><em>Но правда ли это?</em></h2>
+        </div>
+        <p class="sec-lead">То, что мы слышим каждый день, не всегда подтверждается наукой. Открой разбор — внутри объяснение и источник.</p>
+      </div>
+
+      <div class="filters reveal">
+        <div class="chips" id="chips" role="group" aria-label="Фильтр разборов по темам">
+          <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">Все темы <b>6</b></button>
+          <button class="chip" type="button" data-filter="food" aria-pressed="false">Питание</button>
+          <button class="chip" type="button" data-filter="sleep" aria-pressed="false">Сон</button>
+          <button class="chip" type="button" data-filter="move" aria-pressed="false">Активность</button>
+          <button class="chip" type="button" data-filter="habit" aria-pressed="false">Привычки</button>
+        </div>
+        <p class="counter" id="mythCount" role="status">Показано 6 из 6 разборов</p>
+      </div>
+
+      <div class="cards" id="cards">
+
+        <article class="card reveal" data-cat="food">
+          <div class="card-top"><span class="tag tag-myth">Это миф</span><span class="card-n">01</span></div>
+          <span class="card-photo img-frame" data-num="01">
+            <img src="myth-carbs.webp.png" data-fallback="myth-carbs.webp|myth-carbs.png" width="640" height="640" loading="lazy" decoding="async" alt="Буханка хлеба с ломтиками и колоском пшеницы">
+          </span>
+          <p class="meta">Питание · 2 мин</p>
+          <h3>Нужно полностью отказаться от углеводов</h3>
+          <p class="teaser">Разбираемся, почему углеводы бывают разными и что действительно стоит ограничивать.</p>
+          <div class="answer" id="ans-1">
+            <p>Для большинства людей нерафинированные углеводы — часть разнообразного рациона. ВОЗ рекомендует получать их прежде всего из цельных злаков, овощей, фруктов и бобовых. Ограничивать стоит свободные сахара, а не исключать целую группу нутриентов.</p>
+            <a class="src-link" href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">Источник: ВОЗ · Здоровое питание<span aria-hidden="true"> ↗</span></a>
+          </div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="ans-1">Читать разбор</button>
+        </article>
+
+        <article class="card reveal" data-cat="sleep">
+          <div class="card-top"><span class="tag tag-myth">Это миф</span><span class="card-n">02</span></div>
+          <span class="card-photo img-frame" data-num="02">
+            <img src="myth-sleep.webp.png" data-fallback="myth-sleep.webp|myth-sleep.png" width="640" height="640" loading="lazy" decoding="async" alt="Мятный будильник с круглым циферблатом">
+          </span>
+          <p class="meta">Сон · 2 мин</p>
+          <h3>Подростку достаточно шести часов сна</h3>
+          <p class="teaser">Почему ночной отдых — часть заботы о себе, а не потерянное время.</p>
+          <div class="answer" id="ans-2">
+            <p>По рекомендациям CDC подросткам 13–17 лет обычно требуется 8–10 часов сна в сутки. Шесть часов эту потребность не покрывают. Важно и качество: регулярные пробуждения и разбитость утром — повод обсудить сон с врачом.</p>
+            <a class="src-link" href="https://www.cdc.gov/sleep/about/index.html" target="_blank" rel="noopener noreferrer">Источник: CDC · О здоровом сне<span aria-hidden="true"> ↗</span></a>
+          </div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="ans-2">Читать разбор</button>
+        </article>
+
+        <article class="card reveal" data-cat="move">
+          <div class="card-top"><span class="tag tag-myth">Это миф</span><span class="card-n">03</span></div>
+          <span class="card-photo img-frame" data-num="03">
+            <img src="myth-move.webp.png" data-fallback="myth-move.webp|myth-move.png" width="640" height="640" loading="lazy" decoding="async" alt="Чёрный кроссовок с лаймовой подошвой и траекторией прыжка">
+          </span>
+          <p class="meta">Активность · 2 мин</p>
+          <h3>Только тяжёлые тренировки приносят пользу</h3>
+          <p class="teaser">Считаются ли прогулки, танцы и обычные повседневные дела?</p>
+          <div class="answer" id="ans-3">
+            <p>ВОЗ подчёркивает: любая физическая активность лучше её отсутствия. Ходьба, велосипед, подвижные игры и бытовое движение тоже идут в зачёт. Нужная продолжительность и интенсивность зависят от возраста и состояния здоровья.</p>
+            <a class="src-link" href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">Источник: ВОЗ · Физическая активность<span aria-hidden="true"> ↗</span></a>
+          </div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="ans-3">Читать разбор</button>
+        </article>
+
+        <article class="card reveal" data-cat="food">
+          <div class="card-top"><span class="tag tag-myth">Это миф</span><span class="card-n">04</span></div>
+          <span class="card-photo img-frame" data-num="04">
+            <img src="myth-detox.webp.png" data-fallback="myth-detox.webp|myth-detox.png" width="640" height="640" loading="lazy" decoding="async" alt="Мятная чашка травяного чая с зелёным листом">
+          </span>
+          <p class="meta">Питание · 2 мин</p>
+          <h3>Детокс-чаи и соки выводят шлаки</h3>
+          <p class="teaser">Что на самом деле известно об «очищении организма» и его рисках.</p>
+          <div class="answer" id="ans-4">
+            <p>Печень и почки занимаются выведением продуктов обмена постоянно. NCCIH отмечает: доказательств пользы «детокс-программ» мало, а некоторые практики небезопасны. «Шлаки» — маркетинговый термин, а не медицинский диагноз.</p>
+            <a class="src-link" href="https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know" target="_blank" rel="noopener noreferrer">Источник: NIH · NCCIH<span aria-hidden="true"> ↗</span></a>
+          </div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="ans-4">Читать разбор</button>
+        </article>
+
+        <article class="card reveal" data-cat="habit">
+          <div class="card-top"><span class="tag tag-part">Не всё так однозначно</span><span class="card-n">05</span></div>
+          <span class="card-photo img-frame" data-num="05">
+            <img src="myth-water.webp.png" data-fallback="myth-water.webp|myth-water.png" width="640" height="640" loading="lazy" decoding="async" alt="Стакан воды с мерной шкалой на сто, двести и триста миллилитров">
+          </span>
+          <p class="meta">Привычки · 2 мин</p>
+          <h3>Каждому нужно ровно восемь стаканов воды</h3>
+          <p class="teaser">Откуда взялась круглая цифра и на что ориентироваться в реальности.</p>
+          <div class="answer" id="ans-5">
+            <p>Универсальной нормы нет: потребность зависит от массы тела, температуры, активности и рациона. Часть жидкости приходит с едой. Для здорового человека жажда — рабочий ориентир; отдельные состояния требуют рекомендаций врача.</p>
+            <a class="src-link" href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer">Источник: ВОЗ · Питание и питьевой режим<span aria-hidden="true"> ↗</span></a>
+          </div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="ans-5">Читать разбор</button>
+        </article>
+
+        <article class="card reveal" data-cat="habit">
+          <div class="card-top"><span class="tag tag-fact">Это факт</span><span class="card-n">06</span></div>
+          <span class="card-photo img-frame" data-num="06">
+            <img src="myth-screen.webp.png" data-fallback="myth-screen.webp|myth-screen.png" width="640" height="640" loading="lazy" decoding="async" alt="Смартфон с лентой текста и лаймовым полумесяцем рядом">
+          </span>
+          <p class="meta">Привычки · 2 мин</p>
+          <h3>Экран перед сном мешает засыпать</h3>
+          <p class="teaser">Редкий случай, когда популярный совет действительно подтверждается.</p>
+          <div class="answer" id="ans-6">
+            <p>CDC относит отказ от экранов перед сном к гигиене сна: свет и вовлекающий контент затрудняют засыпание и сокращают отдых. Регулярный режим отбоя и подъёма работает лучше, чем попытка отоспаться на выходных.</p>
+            <a class="src-link" href="https://www.cdc.gov/sleep/about/index.html" target="_blank" rel="noopener noreferrer">Источник: CDC · Гигиена сна<span aria-hidden="true"> ↗</span></a>
+          </div>
+          <button class="more" type="button" aria-expanded="false" aria-controls="ans-6">Читать разбор</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ИНТЕРАКТИВ 2: ВИКТОРИНА -->
+  <section class="sec sec-dark" id="quiz" aria-labelledby="quiz-t">
+    <div class="wrap quiz-grid">
+      <div class="quiz-intro reveal">
+        <p class="eyebrow eyebrow-lime">Проверь себя</p>
+        <h2 class="h2 h2-inv" id="quiz-t">Веришь на слово?<br><em>А давай проверим.</em></h2>
+        <p class="lead lead-inv">Пять утверждений о здоровье. Сможешь отличить миф от факта? Объясним каждый ответ.</p>
+        <ul class="quiz-meta"><li>◷ около 3 минут</li><li>без регистрации</li><li>результат сразу</li></ul>
+        <div class="mf" aria-hidden="true"><span>МИФ</span><i>или</i><span>ФАКТ</span></div>
+      </div>
+
+      <div class="quiz-box reveal">
+        <div id="quizStart">
+          <p class="q-kicker">Кажется очевидным. Но всё ли так просто?</p>
+          <p class="q-sub">Узнай новое о привычных вещах. После каждого ответа появится объяснение и источник.</p>
+          <button class="btn btn-lime" type="button" id="quizBegin">Начать викторину</button>
+          <p class="q-note">5 вопросов · результат сразу</p>
+        </div>
+
+        <div id="quizRun" hidden>
+          <div class="q-bar"><span id="qStep">Вопрос 1 из 5</span><span class="q-score" id="qScore">Верно: 0</span></div>
+          <div class="track track-inv"><span class="fill fill-lime" id="qFill"></span></div>
+          <p class="q-text" id="qText"></p>
+          <div class="q-actions">
+            <button class="pick" type="button" data-answer="myth">Это миф</button>
+            <button class="pick" type="button" data-answer="fact">Это факт</button>
+          </div>
+          <div class="q-feedback" id="qFeedback" role="status" aria-live="polite" hidden>
+            <p class="q-verdict" id="qVerdict"></p>
+            <p class="q-explain" id="qExplain"></p>
+            <p class="q-source" id="qSource"></p>
+            <button class="btn btn-lime btn-s" type="button" id="qNext">Дальше</button>
+          </div>
+        </div>
+
+        <div id="quizEnd" hidden>
+          <p class="q-kicker">Готово</p>
+          <p class="end-score" id="endScore"></p>
+          <p class="end-level" id="endLevel"></p>
+          <p class="q-sub" id="endAdvice"></p>
+          <div class="end-actions">
+            <button class="btn btn-lime btn-s" type="button" id="quizAgain">Пройти заново</button>
+            <a class="btn btn-outline btn-s" href="#myths">К разборам</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ИНТЕРАКТИВ 3: ЧЕК-ЛИСТ -->
+  <section class="sec" id="checklist" aria-labelledby="check-t">
+    <div class="wrap check-grid">
+      <div class="check-intro reveal">
+        <p class="eyebrow">Навык на каждый день</p>
+        <h2 class="h2" id="check-t">Не всё, что в ленте,<br><em>правда.</em></h2>
+        <p class="lead">Увидел совет о здоровье? Прежде чем доверять ему, пройди короткий чек-лист. Критическое мышление — тоже полезная привычка.</p>
+        <div class="check-status">
+          <p>Проверено пунктов <b><span id="checkNum">0</span>/5</b></p>
+          <div class="track"><span class="fill fill-ink" id="checkFill"></span></div>
+          <p class="verdict-line" id="checkVerdict">Отмечай то, что есть в публикации.</p>
+        </div>
+        <button class="btn btn-line btn-s" type="button" id="checkReset">Сбросить</button>
+      </div>
+
+      <div class="reveal">
+        <p class="privacy-note">Отметки хранятся только в твоём браузере и никуда не отправляются — <button class="link-btn" type="button" data-open-policy>политика конфиденциальности</button>.</p>
+        <ul class="checks" id="checks">
+          <li><input type="checkbox" id="k1"><label for="k1"><b>Понятно, кто автор</b><span>Указаны имя, квалификация или ответственная организация.</span></label><span class="k-n">01</span></li>
+          <li><input type="checkbox" id="k2"><label for="k2"><b>Есть ссылки на первоисточники</b><span>Можно открыть исследование или официальные рекомендации.</span></label><span class="k-n">02</span></li>
+          <li><input type="checkbox" id="k3"><label for="k3"><b>Информация актуальна</b><span>Есть дата публикации, рекомендации не устарели.</span></label><span class="k-n">03</span></li>
+          <li><input type="checkbox" id="k4"><label for="k4"><b>Нет обещаний чудес</b><span>Автор объясняет ограничения и не гарантирует мгновенный результат.</span></label><span class="k-n">04</span></li>
+          <li><input type="checkbox" id="k5"><label for="k5"><b>Факты подтверждаются независимо</b><span>Другие надёжные источники сообщают то же самое.</span></label><span class="k-n">05</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ИСТОЧНИКИ -->
+  <section class="sec sec-paper" id="sources" aria-labelledby="src-t">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Прозрачность важна</p>
+          <h2 class="h2" id="src-t">У каждого факта<br><em>есть источник.</em></h2>
+        </div>
+        <p class="sec-lead">Не просим верить на слово. Открывай оригиналы и проверяй сам. Материалы источников — на английском, объяснения на сайте — на русском.</p>
+      </div>
+      <ul class="sources">
+        <li class="reveal"><a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet" target="_blank" rel="noopener noreferrer"><span class="s-org">ВОЗ</span><b>Здоровое питание</b><span class="s-desc">Сахар, жиры и разнообразие рациона</span><span class="s-go">Открыть источник ↗</span></a></li>
+        <li class="reveal"><a href="https://www.cdc.gov/sleep/about/index.html" target="_blank" rel="noopener noreferrer"><span class="s-org">CDC</span><b>О здоровом сне</b><span class="s-desc">Продолжительность и качество сна</span><span class="s-go">Открыть источник ↗</span></a></li>
+        <li class="reveal"><a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer"><span class="s-org">ВОЗ</span><b>Физическая активность</b><span class="s-desc">Польза движения и нормы по возрасту</span><span class="s-go">Открыть источник ↗</span></a></li>
+        <li class="reveal"><a href="https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know" target="_blank" rel="noopener noreferrer"><span class="s-org">NIH · NCCIH</span><b>Детокс и очищение</b><span class="s-desc">Что известно о пользе и рисках</span><span class="s-go">Открыть источник ↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- О ПРОЕКТЕ -->
+  <section class="sec about" aria-labelledby="about-t">
+    <div class="wrap about-in reveal">
+      <p class="eyebrow">О проекте</p>
+      <h2 class="h2" id="about-t">Здоровье начинается<br><em>с правильных вопросов.</em></h2>
+      <p class="lead">«Проверено!» — образовательный проект о критическом мышлении и здоровых привычках. Мы разбираем мифы о питании, сне и движении, чтобы осознанный выбор стал проще.</p>
+      <p class="disclaimer">Информация помогает учиться и проверять факты. Она не заменяет консультацию специалиста и не предназначена для постановки диагнозов.</p>
+      <a class="btn btn-ink" href="#myths">Вернуться к разборам</a>
+    </div>
+  </section>
+
+  <noscript><div class="wrap noscript">JavaScript отключён: разборы показаны целиком, викторина и сохранение отметок недоступны.</div></noscript>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <a class="foot-brand" href="#top" aria-label="На самый верх">
+      <img class="foot-logo" src="logo.png" data-fallback="logo|logo.webp" width="640" height="640" loading="lazy" decoding="async" alt="Логотип «Проверено!»">
+    </a>
+    <p>© 2026 «Проверено!» · учебный проект конкурса «Точка выбора»</p>
+    <button class="link-btn" type="button" data-open-policy>Политика конфиденциальности</button>
+  </div>
+</footer>
+
+<button class="up" id="up" type="button" aria-label="Наверх" hidden>
+  <svg width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+</button>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<!-- Политика конфиденциальности -->
+<dialog class="policy" id="policy" aria-labelledby="policy-t">
+  <div class="policy-head">
+    <h2 id="policy-t">Политика конфиденциальности</h2>
+    <button class="icon-x" type="button" data-close-policy aria-label="Закрыть">×</button>
+  </div>
+  <div class="policy-body">
+    <p>Редакция от 21 ноября 2026 года. «Проверено!» — учебный образовательный проект конкурса «Точка выбора».</p>
+
+    <h3>1. Персональные данные</h3>
+    <p>Сайт не собирает, не передаёт и не продаёт персональные данные. Нет регистрации, форм обратной связи, счётчиков аналитики, рекламных сетей и сторонних cookie. Все вычисления выполняются в браузере пользователя.</p>
+
+    <h3>2. Что хранится локально</h3>
+    <ul>
+      <li><code>provereno.checks.v1</code> — отметки чек-листа надёжной публикации;</li>
+      <li><code>provereno.best.v1</code> — лучший результат викторины (число).</li>
+    </ul>
+    <p>Записи не покидают устройство, не содержат идентификаторов личности и удаляются очисткой данных сайта в браузере либо кнопкой «Сбросить». Если хранилище недоступно (приватный режим), сайт работает без сохранения.</p>
+
+    <h3>3. Результаты викторины</h3>
+    <p>Ответы обрабатываются в памяти страницы и на сервер не отправляются. Сохраняется только лучшее количество верных ответов.</p>
+
+    <h3>4. Сетевые запросы</h3>
+    <p>Загружаются только файлы со своего домена: HTML, CSS, JS и восемь изображений (логотип, иллюстрация первого экрана и шесть иллюстраций разборов). Шрифты системные. Внешние домены открываются только по явному клику по ссылке на первоисточник (ВОЗ, CDC, NIH); такие ссылки имеют <code>rel="noopener noreferrer"</code>.</p>
+
+    <h3>5. Реализованные меры безопасности</h3>
+    <ul>
+      <li>HTTPS на площадке размещения (GitHub Pages / Netlify);</li>
+      <li>Content-Security-Policy с <code>default-src 'none'</code>, скрипты только со своего домена;</li>
+      <li><code>X-Content-Type-Options: nosniff</code> и <code>Referrer-Policy: strict-origin-when-cross-origin</code>;</li>
+      <li>отказ от <code>innerHTML</code>, <code>eval</code> и inline-обработчиков — защита от XSS;</li>
+      <li>викторина принимает только заранее заданные варианты ответа, свободных полей ввода нет;</li>
+      <li>секреты, токены и API-ключи в клиентском коде отсутствуют;</li>
+      <li>внешних библиотек и npm-зависимостей в рантайме нет.</li>
+    </ul>
+
+    <h3>6. Ограничения площадки</h3>
+    <p>GitHub Pages не позволяет задавать произвольные HTTP-заголовки, поэтому политика доставляется через <code>&lt;meta http-equiv&gt;</code>. Директивы <code>frame-ancestors</code>, <code>Permissions-Policy</code> и HSTS в meta-тегах браузерами игнорируются — это ограничение платформы. При переносе на Netlify они включаются файлом <code>_headers</code>.</p>
+
+    <h3>7. Медицинская оговорка</h3>
+    <p>Материалы носят просветительский характер, не заменяют консультацию специалиста и не предназначены для постановки диагнозов.</p>
+  </div>
+</dialog>
+
+</body>
+</html>
